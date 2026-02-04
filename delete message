@@ -1,0 +1,9 @@
+<?php
+$conn = new mysqli("localhost", "root", "", "contactdb");
+
+$id = $_GET['id'];
+
+$conn->query("DELETE FROM messages WHERE id=$id");
+
+$conn->close();
+?>
